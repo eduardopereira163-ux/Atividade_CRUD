@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Achados e Perdidos</title>
+</head>
+<body>
+    <h1>📦 Sistema de Achados e Perdidos</h1>
+
+        <!-- Formulário de Cadastro [C - CREATE] -->
+<form id="form-cadastro">
+
+<h3>Cadastrar Novo Item Encontrado </h3>
+<input type="text" id="titulo" placeholder="Titulo do item (ex: Garrafa Azul)" required>
+<input type="text" id="descricao" placeholder="Descricao (cor, marca, detalhes...)">
+<input type="text" id="local_encontrado" placeholder="Local encontrado (ex: Quadra)"required>
+<input type="date" id="data_encontro" required>
+<button type="submit">Cadastrar Item</button>
+</form>
+<!-- Tabela de Listagem [R - READ / u - UPDATE / D - DELETE] -->
+ <table>
+<thead>
+    <tr>
+<th>ID</th>
+<th>Título</th>
+<th>Descrição</th>
+<th>Local</th>
+<th>Data</th>
+<th>Status</th>
+<th>Ações</th>
+    </tr>
+</thead>
+<!-- O Javascript vai preencher este tbody automaticamente  -->
+ <tbody id="tabela-itens"></tbody>
+ </table>
+<!-- Importa o javascript que faz as requisiçoes para o Python -->
+<script src="script.js"></script>
+
+</body>
+</html>

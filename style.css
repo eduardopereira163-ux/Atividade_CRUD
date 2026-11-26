@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+form{
+display: grid;
+gap: 10px;
+background: #f4f6f9;
+padding: 15px;
+border-radius: 8px;
+
+margin-bottom: 25px;
+}
+input,button{
+    padding: 8px;
+    font-size: 14px;
+}
+button{
+    cursor: pointer;
+    background: #0f2c59;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse ;
+}
+th, td{
+border: 1px solid #ccc;
+padding: 8px;
+text-align: left;
+}
+th{
+background: #0f2c59;
+color: white;
+
+}
