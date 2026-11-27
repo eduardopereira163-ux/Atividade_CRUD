@@ -7,7 +7,7 @@ use achados_perdidos;
  descricao text,
  local_encontrado varchar(100) not null,
  data_encontro date not null,
- status enum('Disponivel1','Devolvido') not null default 'Disponivel1',
+ status enum('Disponivel','Devolvido') not null default 'Disponivel',
  retirado_por varchar(100) default null
  );
  

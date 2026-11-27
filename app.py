@@ -82,8 +82,7 @@ def criar_item():
 def devolver_item(id):
     dados = request.get_json(silent=True)
 
-    if not isinstance(dados, dict):
-        return jsonify({"erro": "Envie os dados em formato JSON."}), 400
+ 
 
     retirado_por = dados.get("retirado_por")
 
